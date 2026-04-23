@@ -3,6 +3,7 @@ const summary = {
   "repoName": "gutu-lib-admin-reporting",
   "packageId": "admin-reporting",
   "displayName": "Admin Reporting",
+  "packageCount": 1,
   "group": "Admin Experience",
   "maturity": "Baseline",
   "description": "Report contracts, filter validation, and semantic execution requests.",

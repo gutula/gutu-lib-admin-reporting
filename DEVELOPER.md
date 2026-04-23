@@ -35,6 +35,7 @@ Packages reporting-oriented admin helpers so dashboards and operator summaries c
 | Package ID | `admin-reporting` |
 | Display Name | Admin Reporting |
 | Import Name | `@platform/admin-reporting` |
+| Canonical Namespace Target | `@gutu/admin-reporting` |
 | Version | `0.1.0` |
 | UI Surface | Headless typed exports |
 | Consumption Model | Imports + typed helpers |
@@ -48,6 +49,7 @@ Packages reporting-oriented admin helpers so dashboards and operator summaries c
 | Dev Dependencies | None |
 | React Runtime | No |
 | Workspace Scoped | Yes |
+| Legacy Compatibility IDs | `@platform/admin-reporting` |
 
 ### Dependency interpretation
 
